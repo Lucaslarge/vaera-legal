@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Vaera</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 48px 24px 96px;
+    line-height: 1.6;
+    color: #1a1a1a;
+    background: #fff;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e8e8ea; background: #0e0e10; }
+    a { color: #6fa8ff; }
+  }
+  h1 { font-size: 28px; margin-bottom: 4px; }
+  .updated { color: #767680; font-size: 14px; margin-bottom: 40px; }
+  h2 { font-size: 19px; margin-top: 40px; }
+  ul { padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  a { color: #0066cc; }
+</style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Vaera · Last updated August 30, 2026</p>
+
+  <p>Vaera ("we", "our", "the app") helps you build a healthier relationship with your screen time by turning focused work into spendable minutes. This page explains what data the app collects, why, and how it's handled.</p>
+
+  <h2>Account &amp; identity</h2>
+  <p>When you sign in with Apple or Google, we receive a unique account identifier, and — only if you choose to share it — your name and email address, used solely to identify your account and let you sync across devices. We never see your Apple ID or Google password.</p>
+
+  <h2>What we store on our servers</h2>
+  <p>Vaera is a synced app: your progress is stored on our backend (Supabase) so it's available across your devices and so features like leaderboards, friend circles, and challenges can work. This includes:</p>
+  <ul>
+    <li>Your display name and equipped card</li>
+    <li>Focus session history (start/end time, duration, completion status)</li>
+    <li>Credit balance and transaction history</li>
+    <li>XP, levels, streaks, and unlocked achievements</li>
+    <li>Subscription status (Free / Plus), verified through Apple's StoreKit</li>
+    <li>Friend circle membership and league/ranking standings, if you join one</li>
+    <li>Referral codes you've generated or applied</li>
+  </ul>
+  <p>Credit balances, transactions, and subscription status are treated as sensitive and are only ever written by our server after independent verification — never taken on trust from the app itself.</p>
+
+  <h2>Screen Time data — what we never collect</h2>
+  <p>App blocking uses Apple's Screen Time APIs (Family Controls, Managed Settings, Device Activity). The apps and categories you choose to block are represented to Vaera as opaque tokens provided by Apple — <strong>Vaera never learns the real name of the apps you've selected</strong>, never reads their content, and never sees your activity inside them. This authorization can be reviewed or revoked at any time in the iOS Settings app.</p>
+  <p>We do not capture screenshots, record your screen, or inspect the content of any other app.</p>
+
+  <h2>What we never do</h2>
+  <ul>
+    <li>Sell your data to third parties</li>
+    <li>Show third-party ads or use third-party ad-tracking SDKs</li>
+    <li>Read the content of other apps on your device</li>
+  </ul>
+
+  <h2>Data deletion</h2>
+  <p>You can permanently delete your account and all associated server-side data at any time from Settings → Delete Account. This action is immediate and cannot be undone.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy can be sent to the developer via the contact details listed on the <a href="https://github.com/Lucaslarge/VaeraWallet">GitHub repository</a>.</p>
+</body>
+</html>
