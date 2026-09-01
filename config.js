@@ -4,8 +4,7 @@
 // values, then every "Download" button and "Contact support" link across
 // the site (index.html + support/index.html) updates automatically.
 window.VAERA_CONFIG = {
-  // TODO: replace with the official support inbox once one exists.
-  SUPPORT_EMAIL: "support@REPLACE-ME.example",
+  SUPPORT_EMAIL: "vaera.entreprise@gmail.com",
 
   // TODO: replace with the real App Store listing URL once VÆRA is live,
   // e.g. "https://apps.apple.com/app/id0000000000".
