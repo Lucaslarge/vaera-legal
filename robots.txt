@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lucaslarge.github.io/vaera-legal/sitemap.xml
